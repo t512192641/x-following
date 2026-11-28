@@ -1,6 +1,6 @@
 # cursor
-- handle: @alex_prompter
-- status_id: 2126601665696633271
-- url: https://x.com/alex_prompter/status/2126601665696633271
-- created_at: 2026-11-28T08:58:42.000Z
-- updated_by: 2026-11-28 04:00 ET full_main
+- handle: @affLeopard
+- status_id: 2126663154793087220
+- url: https://x.com/affLeopard/status/2126663154793087220
+- created_at: 2026-11-28T13:03:02.000Z
+- updated_by: 2026-11-28 08:00 ET full_main
