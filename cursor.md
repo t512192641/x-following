@@ -1,6 +1,6 @@
 # cursor
-- handle: @affLeopard
-- status_id: 2126663154793087220
-- url: https://x.com/affLeopard/status/2126663154793087220
-- created_at: 2026-11-28T13:03:02.000Z
-- updated_by: 2026-11-28 08:00 ET full_main
+- handle: @agazdecki
+- status_id: 2126723711273451531
+- url: https://x.com/agazdecki/status/2126723711273451531
+- created_at: 2026-11-28T17:03:40.000Z
+- updated_by: 2026-11-28 12:00 ET full_main
